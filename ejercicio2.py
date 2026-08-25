@@ -146,4 +146,3 @@ for nombre in ["Electro", "Baron Zemo"]:
         print(nombre, "no estaba en la lista")
 
 print()
-print("Cantidad final de personajes:", lista.size())
